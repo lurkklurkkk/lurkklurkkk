@@ -1,0 +1,167 @@
+{
+  "version": 1,
+  "login": "lurkklurkkk",
+  "seed": "#3DAA6B",
+  "seedFromAvatar": false,
+  "scheme": "monochrome",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "socials",
+    "about",
+    "stack",
+    "projects",
+    "stats",
+    "streak",
+    "wave",
+    "buttons"
+  ],
+  "hidden": [],
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "",
+    "subtitle": "Aspiring Android developer. Java/Kotlin. Python to follow. Will build interfaces and small useful tools.",
+    "typing": false,
+    "avatarShape": "pill",
+    "chips": [
+      {
+        "icon": "location_on",
+        "label": "Russia"
+      },
+      {
+        "icon": "code",
+        "label": "Java · Kotlin · Python"
+      },
+      {
+        "icon": "brand:android",
+        "label": "Android/ AOSP ·  CAF"
+      }
+    ]
+  },
+  "about": {
+    "title": "About me",
+    "items": [
+      {
+        "icon": "person",
+        "label": "Developer and designer"
+      },
+      {
+        "icon": "app_badging",
+        "label": "Scripts · Tools · Apps"
+      },
+      {
+        "icon": "palette",
+        "label": "Into Material Design"
+      }
+    ]
+  },
+  "stack": {
+    "title": "Tech stack",
+    "groups": [
+      {
+        "title": "Main Languages",
+        "items": [
+          {
+            "icon": "brand:javascript",
+            "label": "Java"
+          },
+          {
+            "icon": "brand:kotlin",
+            "label": "Kotlin"
+          },
+          {
+            "icon": "brand:python",
+            "label": "Python"
+          }
+        ]
+      },
+      {
+        "title": "Tools",
+        "items": [
+          {
+            "icon": "brand:git",
+            "label": "Git"
+          },
+          {
+            "icon": "brand:figma",
+            "label": "Figma"
+          },
+          {
+            "icon": "brand:githubactions",
+            "label": "GitHub Actions"
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "pinned",
+    "repos": [],
+    "overrides": {},
+    "empty": "No description yet.",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "GitHub activity",
+    "stars": "Stars earned",
+    "contributions": "Contributions this year",
+    "repos": "Public repos",
+    "followers": "Followers",
+    "calendar": "Last 21 days",
+    "weekdays": "SMTWTFS",
+    "languages": "Languages across my repositories",
+    "showLanguages": true
+  },
+  "streak": {
+    "title": "Streak",
+    "current": "Current streak",
+    "longest": "Longest this year",
+    "days": "days"
+  },
+  "socials": {
+    "items": [
+      {
+        "icon": "brand:github",
+        "url": "https://github.com/lurkklurkkk"
+      },
+      {
+        "icon": "brand:gitlab",
+        "url": "https://gitlab.com/lurkklurkk"
+      },
+      {
+        "icon": "brand:codeberg",
+        "url": "https://codeberg.org/lurkklurkk"
+      },
+      {
+        "icon": "brand:telegram",
+        "url": "https://t.me/lurkklurkk"
+      },
+      {
+        "icon": "brand:gmail",
+        "url": "lurkklurkkk@gmail.com"
+      }
+    ],
+    "variant": "chip",
+    "fill": "filled",
+    "card": false,
+    "shape": "soft"
+  },
+  "buttons": {
+    "items": [
+      {
+        "icon": "book_2",
+        "label": "Repositories (My Projects)",
+        "url": "https://github.com/lurkklurkkk?tab=repositories",
+        "style": "filled"
+      },
+      {
+        "icon": "bookmark",
+        "label": "Stars (Favorite Projects)",
+        "url": "https://github.com/lurkklurkkk?tab=stars",
+        "style": "filled"
+      }
+    ],
+    "card": false
+  }
+}

@@ -1,0 +1,186 @@
+{
+  "version": 1,
+  "login": "lurkklurkkk",
+  "seed": "#3DAA6B",
+  "seedFromAvatar": false,
+  "scheme": "fidelity",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "socials",
+    "projects",
+    "stats",
+    "stack",
+    "wave",
+    "buttons",
+    "about",
+    "streak"
+  ],
+  "hidden": [
+    "about",
+    "streak"
+  ],
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "",
+    "subtitle": "Android Developer (Java / Kotlin) | AOSP & FOSS enthusiast. | Develop UIs, Apps & Python utilities",
+    "typing": false,
+    "avatarShape": "pill",
+    "chips": [
+      {
+        "icon": "location_on",
+        "label": "Russia"
+      },
+      {
+        "icon": "code",
+        "label": "Java · Kotlin · Python"
+      },
+      {
+        "icon": "android",
+        "label": "AOSP · CAF"
+      }
+    ]
+  },
+  "about": {
+    "title": "About me",
+    "items": [
+      {
+        "icon": "person",
+        "label": "Developer and designer"
+      },
+      {
+        "icon": "code",
+        "label": "Mostly frontend"
+      },
+      {
+        "icon": "palette",
+        "label": "Into Material Design"
+      }
+    ]
+  },
+  "stack": {
+    "title": "Tech stack",
+    "groups": [
+      {
+        "title": "Languages & Platforms",
+        "items": [
+          {
+            "icon": "brand:javascript",
+            "label": "Java"
+          },
+          {
+            "icon": "brand:kotlin",
+            "label": "Kotlin"
+          },
+          {
+            "icon": "brand:python",
+            "label": "Python"
+          },
+          {
+            "icon": "brand:jetbrains",
+            "label": "JetBrains"
+          }
+        ]
+      },
+      {
+        "title": "Tools",
+        "items": [
+          {
+            "icon": "brand:git",
+            "label": "Git"
+          },
+          {
+            "icon": "brand:gitbook",
+            "label": "GitBook"
+          },
+          {
+            "icon": "brand:githubactions",
+            "label": "GitHub Actions"
+          },
+          {
+            "icon": "brand:jetpackcompose",
+            "label": "Compose"
+          },
+          {
+            "icon": "brand:gitkraken",
+            "label": "GitKraken"
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "pinned",
+    "repos": [],
+    "overrides": {},
+    "empty": "No description yet.",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "GitHub activity",
+    "stars": "Stars earned",
+    "contributions": "Contributions this year",
+    "repos": "Public repos",
+    "followers": "Followers",
+    "calendar": "Last 21 days",
+    "weekdays": "SMTWTFS",
+    "languages": "Languages across my repositories",
+    "showLanguages": true
+  },
+  "streak": {
+    "title": "Streak",
+    "current": "Current streak",
+    "longest": "Longest this year",
+    "days": "days"
+  },
+  "socials": {
+    "items": [
+      {
+        "icon": "brand:github",
+        "url": "https://github.com/lurkklurkkk"
+      },
+      {
+        "icon": "brand:gitlab",
+        "url": "https://gitlab.com/lurkklurkk"
+      },
+      {
+        "icon": "brand:codeberg",
+        "url": "https://codeberg.org/lurkklurkk"
+      },
+      {
+        "icon": "brand:habr",
+        "url": "https://habr.com/ru/users/lurkklurkk/"
+      },
+      {
+        "icon": "brand:telegram",
+        "url": "https://t.me/lurkklurkk"
+      },
+      {
+        "icon": "brand:gmail",
+        "url": "lurkklurkkk@gmail.com"
+      }
+    ],
+    "variant": "chip",
+    "fill": "filled",
+    "card": false,
+    "shape": "soft"
+  },
+  "buttons": {
+    "items": [
+      {
+        "icon": "book_2",
+        "label": "Repositories (My Projects)",
+        "url": "https://github.com/lurkklurkkk?tab=repositories",
+        "style": "filled"
+      },
+      {
+        "icon": "bookmark",
+        "label": "Stars (Favorite Projects)",
+        "url": "https://github.com/lurkklurkkk?tab=stars",
+        "style": "filled"
+      }
+    ],
+    "card": false
+  }
+}

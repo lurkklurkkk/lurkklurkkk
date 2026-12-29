@@ -1,9 +1,9 @@
 {
- "key": "dcb3712a",
+ "key": "5ff9bb0a",
  "stars": 0,
  "contributions": 4,
  "repos": 1,
- "followers": 6,
+ "followers": 7,
  "languages": [],
  "days": [
   [
@@ -89,9 +89,13 @@
    {
     "c": 0,
     "day": 28,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 29,
     "today": true
    },
-   null,
    null,
    null,
    null,
